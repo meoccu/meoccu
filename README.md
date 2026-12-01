@@ -7,7 +7,7 @@
   </picture>
 </div>
 
-<!-- 动态打字机标语（迁移至官方 demolab 稳定服务） -->
+<!-- 动态打字机标语 -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=500&size=20&duration=3500&pause=1500&color=58A6FF&center=true&vCenter=true&width=640&height=44&lines=%E5%8F%AA%E6%98%AF%E6%9C%80%E5%BE%AE%E5%B0%8F%E7%9A%84%E8%9D%B6%E7%BF%BC%EF%BC%8C%E4%B9%9F%E8%83%BD%E6%8E%80%E8%B5%B7%E6%94%B9%E5%8F%98%E9%A3%8E%E6%9A%B4%E7%9A%84%E6%B0%94%E6%B5%81%E3%80%82;%E7%83%AD%E7%88%B1%E4%BC%98%E9%9B%85%E7%9A%84%E4%BB%A3%E7%A0%81%E4%B8%8E%E8%AE%BE%E8%AE%A1%EF%BC%8C%E8%BF%BD%E6%B1%82%E5%AE%9E%E7%94%A8%E4%B8%8E%E7%BE%8E%E6%84%9F%E7%9A%84%E5%B9%B3%E8%A1%A1%E3%80%82;%E4%BF%9D%E6%8C%81%E7%AC%A8%E6%8B%99%EF%BC%8C%E6%8C%81%E7%BB%AD%E8%BF%AD%E4%BB%A3+%E2%9C%A8" />
@@ -32,19 +32,23 @@
 
 ### 🛠️ Tech Stack
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,react,vue,tailwind,py,wordpress,git&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,react,vue,tailwind,py,wordpress,git&theme=light" />
-    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=html,css,js,react,vue,tailwind,py,wordpress,git&theme=light" />
-  </picture>
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
 
 ---
 
 ### 📊 GitHub Dashboard
 
-<!-- 贡献趋势曲线 + 个人概览（替代已停服的 activity-graph） -->
+<!-- 贡献趋势曲线 + 个人概览 -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=meoccu&theme=github_dark" />
@@ -53,7 +57,7 @@
   </picture>
 </div>
 
-<!-- 统计卡片 + 语言分布（双栏并排） -->
+<!-- 统计卡片 + 语言分布 -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=meoccu&theme=github_dark" />
@@ -67,7 +71,7 @@
   </picture>
 </div>
 
-<!-- 连续提交记录（迁移至 demolab.com 并统一配色） -->
+<!-- 连续提交记录 -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=meoccu&background=0D1117&border=2E343B&stroke=2E343B&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=6" />
